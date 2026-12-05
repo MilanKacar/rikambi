@@ -564,11 +564,11 @@ def viber_message(listing):
 
 
 def viber_link(listing):
-    """Viber deep link with a prefilled part-specific message.
-    Uses viber://chat with both number and text so the app opens the chat
-    with the message already typed in the input box."""
+    """Viber web link with a prefilled message (draft).
+    Uses https://viber.me/<number>?draft=... which opens in any browser and
+    redirects into Viber with the message already typed in the input box."""
     from urllib.parse import quote
-    return f"viber://chat?number={VIBER_NUMBER}&text={quote(viber_message(listing))}"
+    return f"https://viber.me/{VIBER_NUMBER}?draft={quote(viber_message(listing))}"
 
 
 GENERIC_VIBER_MSG = (
@@ -579,7 +579,7 @@ GENERIC_VIBER_MSG = (
 
 def viber_link_generic():
     from urllib.parse import quote
-    return f"viber://chat?number={VIBER_NUMBER}&text={quote(GENERIC_VIBER_MSG)}"
+    return f"https://viber.me/{VIBER_NUMBER}?draft={quote(GENERIC_VIBER_MSG)}"
 
 
 def meta_description(listing):
@@ -825,7 +825,7 @@ def page_shell(*, title, description, canonical, og_image, body, jsonld="", acti
 </main>
 <div class="mobile-call">
   <a class="mobile-call-btn mobile-call-phone" href="tel:{PHONE_TEL}">{icon('phone', cls='ico', size=18)} <span>Pozovi</span></a>
-  <a class="mobile-call-btn mobile-call-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}">{viber_img(18, 'viber-ico')} <span>Viber</span></a>
+  <a class="mobile-call-btn mobile-call-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}" target="_blank" rel="noopener">{viber_img(18, 'viber-ico')} <span>Viber</span></a>
 </div>
 <script src="/src/js/search.js"></script>
 <script src="/src/js/contact.js"></script>
@@ -904,7 +904,7 @@ def page_shell(*, title, description, canonical, og_image, body, jsonld="", acti
         <div class="footer-social">
           <a href="{OLX}" rel="noopener" target="_blank" aria-label="OLX">{olx_img(20, 'olx-ico footer-olx')}</a>
           <a href="{INSTAGRAM}" rel="noopener" target="_blank" aria-label="Instagram">{social_icon('instagram', 20)}</a>
-          <a href="{e(viber_link_generic())}" aria-label="Viber">{viber_img(20, 'viber-ico footer-viber')}</a>
+          <a href="{e(viber_link_generic())}" target="_blank" rel="noopener" aria-label="Viber">{viber_img(20, 'viber-ico footer-viber')}</a>
           <a href="mailto:{EMAIL}" aria-label="E-mail">{icon('mail', size=20)}</a>
         </div>
         <p class="footer-muted">Pratite nas za novosti i ponude.</p>
@@ -941,7 +941,7 @@ def card_html(listing, images, lazy=True):
     <p class="card-note">Provjerite dostupnost</p>
     <div class="card-actions">
       <a class="card-call" href="tel:{PHONE_TEL}">Pozovi</a>
-      <a class="card-viber" href="{e(viber_link(listing))}" data-viber="{e(viber_message(listing))}">{viber_img(15, 'viber-ico')} Viber</a>
+      <a class="card-viber" href="{e(viber_link(listing))}" data-viber="{e(viber_message(listing))}" target="_blank" rel="noopener">{viber_img(15, 'viber-ico')} Viber</a>
     </div>
   </div>
 </article>"""
@@ -1065,7 +1065,7 @@ def render_listing_page(listing):
     <p class="listing-price">{e(price or 'Cijena na upit')}</p>
     <p class="listing-avail">{e(avail_txt)}</p>
     <div class="cta-row">
-      <a class="btn-primary btn-viber" href="{e(vlink)}" data-viber="{e(vmsg)}">{viber_img(18, 'viber-ico')} Viber poruka</a>
+      <a class="btn-primary btn-viber" href="{e(vlink)}" data-viber="{e(vmsg)}" target="_blank" rel="noopener">{viber_img(18, 'viber-ico')} Viber poruka</a>
       <a class="btn-secondary" href="tel:{PHONE_TEL}">{icon('phone', size=17)} Pozovi: {e(PHONE_DISPLAY)}</a>
     </div>
     {brand_links}
@@ -1510,7 +1510,7 @@ def render_home_page(listings, images_by_id, all_categories, all_brands, brand_c
       <p class="contact-line">{icon('phone')} <a href="tel:{PHONE_TEL}">{e(PHONE_DISPLAY)}</a></p>
       <p class="contact-line">{icon('mail')} <a href="mailto:{EMAIL}">{e(EMAIL)}</a></p>
       <p class="contact-actions">
-        <a class="btn-primary btn-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}">{viber_img(18, 'viber-ico')} Viber poruka</a>
+        <a class="btn-primary btn-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}" target="_blank" rel="noopener">{viber_img(18, 'viber-ico')} Viber poruka</a>
         <a class="btn-secondary" href="tel:{PHONE_TEL}">{icon('phone', size=17)} Pozovi</a>
       </p>
       <p class="contact-note">Slobodan parking je dostupan.</p>
@@ -1568,7 +1568,7 @@ def render_home_page(listings, images_by_id, all_categories, all_brands, brand_c
   </div>
   <div class="faq-cta">
     <p>Niste našli odgovor? Tu smo za vas.</p>
-    <a class="btn-primary btn-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}">{viber_img(18, 'viber-ico')} Viber poruka</a>
+    <a class="btn-primary btn-viber" href="{e(viber_link_generic())}" data-viber="{e(GENERIC_VIBER_MSG)}" target="_blank" rel="noopener">{viber_img(18, 'viber-ico')} Viber poruka</a>
     <a class="btn-secondary" href="tel:{PHONE_TEL}">{icon('phone', size=17)} Pozovi: {e(PHONE_DISPLAY)}</a>
   </div>
 </section>"""
