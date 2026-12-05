@@ -1,0 +1,6 @@
+# Raw OLX export — contains internal data + original images. NEVER publish.
+_raw/
+_raw_edited/
+data/
+build.py
+optimize_images.py
