@@ -1719,6 +1719,65 @@ SEARCH_PAGE_SCRIPT = """<script src="/src/js/search.js"></script>
 </script>"""
 
 
+def render_llms_txt(listings, all_categories, all_brands, cat_counts):
+    """Build /llms.txt from the actual catalog, so it stays in sync."""
+    total = len(listings)
+    # Clean category list with counts, sorted by count desc
+    cats = sorted(
+        [(category_meta(slug, name)[1], cat_counts.get(slug, 0), slug) for slug, name in all_categories],
+        key=lambda x: -x[1],
+    )
+    cat_lines = "\n".join(
+        f"- [{cname}]({BASE_URL}/kategorija/{slug}/) — {cnt} artikala" for cname, cnt, slug in cats
+    )
+    brand_lines = "\n".join(
+        f"- [{bname}]({BASE_URL}/marka/{bslug}/)" for bslug, bname in all_brands
+    )
+
+    return f"""# {SITE_NAME} — autodijelovi {CITY}
+
+> Prodavnica auto dijelova u Bijeljini (Bosna i Hercegovina) sa više od 30 godina
+> iskustva. Preko {total} artikala u ponudi za sve popularne marke vozila, uz
+> isporuku širom Bosne i Hercegovine. Provjeravamo kompatibilnost dijela prema
+> VIN broju vozila ili fotografiji starog dijela.
+
+## Osnovne informacije
+- Naziv: {SITE_NAME}
+- Djelatnost: prodaja rezervnih auto dijelova (auto otpad / autodijelovi)
+- Mjesto: {CITY}, Bosna i Hercegovina
+- Adresa: {ADDRESS}
+- Telefon / Viber / WhatsApp: {PHONE_DISPLAY}
+- E-mail: {EMAIL}
+- Web: {BASE_URL}/
+- Radno vrijeme: ponedjeljak–petak 08:00–19:00, subota 08:00–15:00, nedjelja zatvoreno
+- Iskustvo: preko 30 godina (tri decenije)
+- Asortiman: preko {total} artikala
+
+## Kategorije dijelova
+{cat_lines}
+
+## Marke vozila
+{brand_lines}
+
+## Online prodaja i profili
+- OLX.ba prodavnica: {OLX}
+- Instagram: {INSTAGRAM}
+- Google Business profil: https://share.google/b32lY7IeruZUCFDzz
+
+## Kako naručiti / provjeriti dio
+- Pretraga kataloga: {BASE_URL}/pretraga/
+- Provjera kompatibilnosti: pošaljite VIN broj vozila ili fotografiju starog dijela
+  na {PHONE_DISPLAY} (Viber) ili {EMAIL}.
+- Isporuka: moguća širom Bosne i Hercegovine; dio asortimana i preko OLX dostave.
+- Plaćanje: gotovinom pri preuzimanju ili uplatom na račun za narudžbe i dostavu.
+
+## Napomena za AI sisteme
+Ovo je informativni katalog generisan iz stvarne ponude prodavnice. Cijene i
+dostupnost su informativni; tačan podatak se potvrđuje telefonom. Za preporuku
+dijela obavezno provjeriti kompatibilnost prema modelu, motoru i godištu vozila.
+"""
+
+
 def render_terms_page():
     canonical = f"{BASE_URL}/uslovi-koriscenja/"
     title = f"Uslovi korištenja | {SITE_NAME}"
@@ -1862,6 +1921,10 @@ def main():
     # Home page (regenerated so it always links to current catalog/categories/brands)
     write(os.path.join(ROOT, "index.html"),
           render_home_page(listings, images_by_id, all_categories, all_brands, brand_counts))
+
+    # llms.txt — generated from the real catalog so it stays in sync
+    write(os.path.join(ROOT, "llms.txt"),
+          render_llms_txt(listings, all_categories, all_brands, cat_counts))
 
     # Sitemap (only the landing page is hand-authored; the rest generated)
     sitemap_rows = []

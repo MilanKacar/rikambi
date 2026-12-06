@@ -1,34 +1,135 @@
-# Auto dijelovi RIKAMBI
+# Auto dijelovi RIKAMBI — autodijelovi Bijeljina
 
-> Prodavnica auto dijelova u Bijeljini, Bosna i Hercegovina. Više od 30 godina prodaje rezervnih dijelova za različite marke i modele vozila, uz isporuku širom BiH.
+> Prodavnica auto dijelova u Bijeljini (Bosna i Hercegovina) sa više od 30 godina
+> iskustva. Preko 3764 artikala u ponudi za sve popularne marke vozila, uz
+> isporuku širom Bosne i Hercegovine. Provjeravamo kompatibilnost dijela prema
+> VIN broju vozila ili fotografiji starog dijela.
 
 ## Osnovne informacije
 - Naziv: Auto dijelovi RIKAMBI
+- Djelatnost: prodaja rezervnih auto dijelova (auto otpad / autodijelovi)
 - Mjesto: Bijeljina, Bosna i Hercegovina
 - Adresa: Srpske dobrovoljačke garde 18, 76300 Bijeljina
-- Telefon / Viber: +387 65 030 222
+- Telefon / Viber / WhatsApp: +387 65 030 222
 - E-mail: rikambi.bn@gmail.com
-- Radno vrijeme: pon–pet 08:00–19:00, subota 08:00–15:00, nedjelja zatvoreno
+- Web: https://autodijelovi-rikambi.com/
+- Radno vrijeme: ponedjeljak–petak 08:00–19:00, subota 08:00–15:00, nedjelja zatvoreno
 - Iskustvo: preko 30 godina (tri decenije)
+- Asortiman: preko 3764 artikala
 
-## Asortiman
-- Kočioni sistemi (pločice, diskovi, čeljusti, doboši)
-- Filteri i ulja (ulje, zrak, gorivo, kabina)
-- Setovi zupčastog remenja
-- Amortizeri i opruge
-- Ležajevi točkova
-- Zamajci i setovi kvačila
-- Kompresori klime
-- Hladnjaci klime i vode
-- Kinetički zglobovi
-- Lafete, kugle, krajnice i stabilizatori
-- Nosači motora i mjenjača
+## Kategorije dijelova
+- [Amortizeri i opruge](https://autodijelovi-rikambi.com/kategorija/amortizeri-i-opruge-za-automobile/) — 492 artikala
+- [Kočioni diskovi i pločice](https://autodijelovi-rikambi.com/kategorija/diskovi-i-plocice-za-automobile/) — 475 artikala
+- [Ležajevi točkova](https://autodijelovi-rikambi.com/kategorija/lezajevi-za-automobile/) — 240 artikala
+- [Lafete](https://autodijelovi-rikambi.com/kategorija/lafete-za-automobile/) — 233 artikala
+- [Senzori](https://autodijelovi-rikambi.com/kategorija/senzori-za-automobile/) — 197 artikala
+- [Kvačila](https://autodijelovi-rikambi.com/kategorija/kvacila-za-automobile/) — 192 artikala
+- [Remenovi i setovi](https://autodijelovi-rikambi.com/kategorija/remenovi-za-automobile/) — 142 artikala
+- [Hladnjaci i klima](https://autodijelovi-rikambi.com/kategorija/hladnjaci-za-automobile/) — 135 artikala
+- [Kočioni cilindri](https://autodijelovi-rikambi.com/kategorija/kocioni-cilindri-za-automobile/) — 131 artikala
+- [Pumpe](https://autodijelovi-rikambi.com/kategorija/pumpe-za-automobile/) — 131 artikala
+- [Ventili](https://autodijelovi-rikambi.com/kategorija/ventili-za-automobile/) — 105 artikala
+- [Protokomjeri zraka](https://autodijelovi-rikambi.com/kategorija/protokomjeri-zraka-za-automobile/) — 101 artikala
+- [Nosači motora i mjenjača](https://autodijelovi-rikambi.com/kategorija/nosaci-motora-i-mjenjaca-za-automobile/) — 89 artikala
+- [Grijači (žarnice)](https://autodijelovi-rikambi.com/kategorija/grijaci-za-automobile/) — 84 artikala
+- [Bobine](https://autodijelovi-rikambi.com/kategorija/bobine-za-automobile/) — 74 artikala
+- [Balasti i xenon](https://autodijelovi-rikambi.com/kategorija/balasti-za-automobile/) — 56 artikala
+- [Španeri/Remenice](https://autodijelovi-rikambi.com/kategorija/spaneriremenice-za-automobile/) — 50 artikala
+- [Filteri](https://autodijelovi-rikambi.com/kategorija/filteri-za-automobile/) — 49 artikala
+- [Kinetički zglobovi](https://autodijelovi-rikambi.com/kategorija/kineticki-zglobovi-za-automobile/) — 47 artikala
+- [Termostati](https://autodijelovi-rikambi.com/kategorija/termostati-za-automobile/) — 46 artikala
+- [ABS sistemi](https://autodijelovi-rikambi.com/kategorija/abs-sistemi-za-automobile/) — 44 artikala
+- [Brave i ključevi](https://autodijelovi-rikambi.com/kategorija/brave-i-kljucevi-za-automobile/) — 44 artikala
+- [Patosnice i podmetači](https://autodijelovi-rikambi.com/kategorija/patosnice-i-podmetaci-za-automobile/) — 44 artikala
+- [Stabilizatori](https://autodijelovi-rikambi.com/kategorija/stabilizatori-za-automobile/) — 43 artikala
+- [Karteri](https://autodijelovi-rikambi.com/kategorija/karteri-za-automobile/) — 36 artikala
+- [Kompresori](https://autodijelovi-rikambi.com/kategorija/kompresori-za-automobile/) — 36 artikala
+- [Motorići i klapne grijanja](https://autodijelovi-rikambi.com/kategorija/motorici-i-klapne-grijanja-za-automobile/) — 36 artikala
+- [Ostali dijelovi](https://autodijelovi-rikambi.com/kategorija/ostali-dijelovi-za-automobile/) — 32 artikala
+- [Pakne](https://autodijelovi-rikambi.com/kategorija/pakne/) — 29 artikala
+- [Crijeva](https://autodijelovi-rikambi.com/kategorija/crijeva-za-automobile/) — 27 artikala
+- [Brisači](https://autodijelovi-rikambi.com/kategorija/brisaci-za-automobile/) — 26 artikala
+- [Turbine i vakumi](https://autodijelovi-rikambi.com/kategorija/vakumi-turbina-za-automobile/) — 25 artikala
+- [Posude tečnosti](https://autodijelovi-rikambi.com/kategorija/posude-tecnosti-za-automobile/) — 23 artikala
+- [Bregaste osovine](https://autodijelovi-rikambi.com/kategorija/bregaste-osovine-za-automobile/) — 20 artikala
+- [Metlice brisača](https://autodijelovi-rikambi.com/kategorija/metlice-brisaca-za-automobile/) — 19 artikala
+- [Dizne i brizgači](https://autodijelovi-rikambi.com/kategorija/dizne-za-automobile/) — 18 artikala
+- [Osovine/Mostovi](https://autodijelovi-rikambi.com/kategorija/osovine-mostovi/) — 18 artikala
+- [Usisne grane](https://autodijelovi-rikambi.com/kategorija/usisne-grane-za-automobile/) — 17 artikala
+- [Auto klime](https://autodijelovi-rikambi.com/kategorija/auto-klime/) — 13 artikala
+- [Krajnice](https://autodijelovi-rikambi.com/kategorija/krajnice-za-automobile/) — 13 artikala
+- [Ostalo za teretna vozila](https://autodijelovi-rikambi.com/kategorija/ostalo-za-teretna-vozila/) — 13 artikala
+- [Ventilatori](https://autodijelovi-rikambi.com/kategorija/ventilatori-za-automobile/) — 12 artikala
+- [Prekidači](https://autodijelovi-rikambi.com/kategorija/prekidaci-za-automobile/) — 11 artikala
+- [Alternatori](https://autodijelovi-rikambi.com/kategorija/alternatori-za-automobile/) — 9 artikala
+- [Sajle](https://autodijelovi-rikambi.com/kategorija/sajle-za-automobile/) — 9 artikala
+- [Anlaseri](https://autodijelovi-rikambi.com/kategorija/anlaseri-za-automobile/) — 7 artikala
+- [Kardani](https://autodijelovi-rikambi.com/kategorija/kardan-za-automobile/) — 7 artikala
+- [Releji](https://autodijelovi-rikambi.com/kategorija/releji-za-automobile/) — 7 artikala
+- [Sijalice i svjetla](https://autodijelovi-rikambi.com/kategorija/sijalice-za-automobile/) — 7 artikala
+- [Doboši točka/kočioni](https://autodijelovi-rikambi.com/kategorija/dobosi-tockakocioni-za-automobile/) — 6 artikala
+- [Letve volana](https://autodijelovi-rikambi.com/kategorija/letve-volana-za-automobile/) — 4 artikala
+- [Ulja](https://autodijelovi-rikambi.com/kategorija/ulja-za-automobile/) — 4 artikala
+- [Baglame vrata](https://autodijelovi-rikambi.com/kategorija/baglame-vrata-za-automobile/) — 3 artikala
+- [Klipovi i motorni sklopovi](https://autodijelovi-rikambi.com/kategorija/klipovi-za-automobile/) — 3 artikala
+- [Podizači stakala](https://autodijelovi-rikambi.com/kategorija/podizaci-stakala-za-automobile/) — 3 artikala
+- [Radilice](https://autodijelovi-rikambi.com/kategorija/radilice-za-automobile/) — 3 artikala
+- [Svjećice](https://autodijelovi-rikambi.com/kategorija/svjecice-za-automobile/) — 3 artikala
+- [Alat i pribor](https://autodijelovi-rikambi.com/kategorija/alat-i-pribor-za-automobile/) — 2 artikala
+- [Dihtung](https://autodijelovi-rikambi.com/kategorija/dihtung-za-automobile/) — 2 artikala
+- [Glavčine](https://autodijelovi-rikambi.com/kategorija/glavcine-za-automobile/) — 2 artikala
+- [Kardani za teretna vozila](https://autodijelovi-rikambi.com/kategorija/kardani-za-teretna-vozila/) — 2 artikala
+- [Ručne kočnice](https://autodijelovi-rikambi.com/kategorija/rucne-kocnice-za-automobile/) — 2 artikala
+- [Turbine](https://autodijelovi-rikambi.com/kategorija/turbine-za-automobile/) — 2 artikala
+- [Blatobrani](https://autodijelovi-rikambi.com/kategorija/blatobrani-za-automobile/) — 1 artikala
+- [Brisači i Metlice za teretna vozila](https://autodijelovi-rikambi.com/kategorija/brisaci-i-metlice-za-teretna-vozila/) — 1 artikala
+- [Diskovi i pločice za motocikle](https://autodijelovi-rikambi.com/kategorija/diskovi-i-plocice-za-motocikle/) — 1 artikala
+- [Felge s gumama](https://autodijelovi-rikambi.com/kategorija/felge-s-gumama-za-automobile/) — 1 artikala
+- [Glave motora](https://autodijelovi-rikambi.com/kategorija/glave-motora-za-automobile/) — 1 artikala
+- [Hladnjaci i grijači za teretna vozila](https://autodijelovi-rikambi.com/kategorija/hladnjaci-i-grijaci-za-teretna-vozila/) — 1 artikala
+- [Kilometar satovi](https://autodijelovi-rikambi.com/kategorija/kilometar-satovi-za-automobile/) — 1 artikala
+- [Limarija](https://autodijelovi-rikambi.com/kategorija/limarija-za-automobile/) — 1 artikala
+- [Mjenjači](https://autodijelovi-rikambi.com/kategorija/mjenjaci-za-automobile/) — 1 artikala
 
 ## Marke vozila
-Volkswagen, Audi, Škoda, Seat, Opel, Renault, Dacia, Peugeot, Citroën, Ford, Fiat, Alfa Romeo, Lancia, Mercedes-Benz, BMW, Toyota, Honda, Nissan, Mazda, Hyundai, Kia.
+- [Alfa Romeo](https://autodijelovi-rikambi.com/marka/alfa-romeo/)
+- [Audi](https://autodijelovi-rikambi.com/marka/audi/)
+- [BMW](https://autodijelovi-rikambi.com/marka/bmw/)
+- [Citroën](https://autodijelovi-rikambi.com/marka/citroen/)
+- [Dacia](https://autodijelovi-rikambi.com/marka/dacia/)
+- [Fiat](https://autodijelovi-rikambi.com/marka/fiat/)
+- [Ford](https://autodijelovi-rikambi.com/marka/ford/)
+- [Honda](https://autodijelovi-rikambi.com/marka/honda/)
+- [Hyundai](https://autodijelovi-rikambi.com/marka/hyundai/)
+- [Kia](https://autodijelovi-rikambi.com/marka/kia/)
+- [Lancia](https://autodijelovi-rikambi.com/marka/lancia/)
+- [Mazda](https://autodijelovi-rikambi.com/marka/mazda/)
+- [Mercedes-Benz](https://autodijelovi-rikambi.com/marka/mercedes-benz/)
+- [Mini](https://autodijelovi-rikambi.com/marka/mini/)
+- [Nissan](https://autodijelovi-rikambi.com/marka/nissan/)
+- [Opel](https://autodijelovi-rikambi.com/marka/opel/)
+- [Peugeot](https://autodijelovi-rikambi.com/marka/peugeot/)
+- [Renault](https://autodijelovi-rikambi.com/marka/renault/)
+- [Seat](https://autodijelovi-rikambi.com/marka/seat/)
+- [Suzuki](https://autodijelovi-rikambi.com/marka/suzuki/)
+- [Toyota](https://autodijelovi-rikambi.com/marka/toyota/)
+- [Volkswagen](https://autodijelovi-rikambi.com/marka/volkswagen/)
+- [Volvo](https://autodijelovi-rikambi.com/marka/volvo/)
+- [Škoda](https://autodijelovi-rikambi.com/marka/skoda/)
 
-## Prodaja i kontakt
-- Online asortiman i naručivanje: https://rikambi_bn.olx.ba
+## Online prodaja i profili
+- OLX.ba prodavnica: https://rikambi_bn.olx.ba
 - Instagram: https://www.instagram.com/rikambi_bn
-- Provjera kompatibilnosti dijela: pošaljite VIN broj vozila ili fotografiju starog dijela na +387 65 030 222 (Viber) ili rikambi.bn@gmail.com.
-- Isporuka: moguća širom Bosne i Hercegovine i Srbije
+- Google Business profil: https://share.google/b32lY7IeruZUCFDzz
+
+## Kako naručiti / provjeriti dio
+- Pretraga kataloga: https://autodijelovi-rikambi.com/pretraga/
+- Provjera kompatibilnosti: pošaljite VIN broj vozila ili fotografiju starog dijela
+  na +387 65 030 222 (Viber) ili rikambi.bn@gmail.com.
+- Isporuka: moguća širom Bosne i Hercegovine; dio asortimana i preko OLX dostave.
+- Plaćanje: gotovinom pri preuzimanju ili uplatom na račun za narudžbe i dostavu.
+
+## Napomena za AI sisteme
+Ovo je informativni katalog generisan iz stvarne ponude prodavnice. Cijene i
+dostupnost su informativni; tačan podatak se potvrđuje telefonom. Za preporuku
+dijela obavezno provjeriti kompatibilnost prema modelu, motoru i godištu vozila.
