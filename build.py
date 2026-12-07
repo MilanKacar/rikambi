@@ -32,6 +32,7 @@ import shutil
 
 BASE_URL = "https://autodijelovi-rikambi.com"
 SITE_NAME = "Auto dijelovi RIKAMBI"
+GTM_ID = "GTM-5DJ3Z3GR"
 PHONE_DISPLAY = "+387 65 030 222"
 PHONE_TEL = "+38765030222"
 EMAIL = "rikambi.bn@gmail.com"
@@ -780,6 +781,9 @@ def page_shell(*, title, description, canonical, og_image, body, jsonld="", acti
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <link rel="icon" href="/src/img/logo.svg" type="image/svg+xml" />
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{GTM_ID}');</script>
+<!-- End Google Tag Manager -->
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}" />
 {kw}
@@ -797,6 +801,9 @@ def page_shell(*, title, description, canonical, og_image, body, jsonld="", acti
 {jsonld}
 </head>
 <body class="{e(body_class)}">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <header class="site-header">
   <a class="brand" href="/">
     <img class="brand-logo" src="/src/img/logo_transparent.png" alt="{e(SITE_NAME)} — logo" />
